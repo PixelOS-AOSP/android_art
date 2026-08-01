@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d41adc48_23bc0933",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000034
+      },
+      "writtenOn": "2026-08-01T16:03:16Z",
+      "side": 1,
+      "message": "You should update from the latest patch https://github.com/VoltageOS-staging/art/commit/f9a849d100e4a992d0a31ca202da202b15911769",
+      "revId": "51dd0019e013eb515cdcffc43876e93ca4286bfa",
+      "serverId": "58543e18-2196-4633-8043-7787712585ad"
+    }
+  ]
+}
